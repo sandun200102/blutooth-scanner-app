@@ -1,0 +1,2 @@
+package lk.aurevix.scanner;
+public class KeyboardTest { public static void main(String[] a){for(char c=32;c<127;c++)Keyboard.validate(String.valueOf(c));assert Keyboard.report('A')[0]==2;assert Keyboard.report('0')[2]==39;assert Keyboard.report('\n')[2]==40;assert Keyboard.report('!')[2]==30;try{Keyboard.validate("a\n");throw new AssertionError();}catch(IllegalArgumentException expected){}System.out.println("ASCII keyboard mapping test passed");}}
